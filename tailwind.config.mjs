@@ -2,6 +2,12 @@ export default {
   content: ["./app/**/*.{js,ts,jsx,tsx}", "./components/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
+      backdropBlur: {
+        '120': '120px',
+      },
+      backdropSaturate: {
+        '200': '200%',
+      },
       keyframes: {
         orbit: {
           "0%": {

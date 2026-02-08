@@ -3,6 +3,7 @@ import { BookOpenIcon, InfoIcon, LifeBuoyIcon } from "lucide-react";
 import Logo from "@/components/logo";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { RainbowButton } from "@/components/magicui/rainbow-button";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -26,8 +27,10 @@ const navigationLinks = [
     submenu: true,
     type: "simple",
     items: [
-      { href: "#", label: "Project 1" },
-      { href: "#", label: "Product 2" },
+      { href: "https://baithak-app.vercel.app", label: "Baithak.pk" },
+      { href: "https://nutecfast.vercel.app", label: "FAST NUTEC Event" },
+      { href: "https://scene-on.vercel.app", label: "Scene On! Movie App" },
+      { href: "https://abdul-majeed.vercel.app", label: "Portfolio" },
     ],
   },
   {
@@ -43,9 +46,17 @@ const navigationLinks = [
 ];
 
 export default function NavBar() {
+  const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = "/AbdulMajeed_Resume.pdf";
+    link.download = "AbdulMajeed_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
   return (
     <header className="border-b px-4 md:px-6">
-      <div className="flex h-16 items-center justify-between gap-4">
+      <div className="flex flex-row h-16 items-center justify-between gap-4">
         {/* Left side */}
         <div className="flex items-center gap-2">
           {/* Mobile menu trigger */}
@@ -232,13 +243,8 @@ export default function NavBar() {
           </div>
         </div>
         {/* Right side */}
-        <div className="flex items-center gap-2">
-          <Button asChild variant="ghost" size="sm" className="text-sm">
-            <a href="#">View my work</a>
-          </Button>
-          <Button asChild size="sm" className="text-sm">
-            <a href="#">Download CV</a>
-          </Button>
+        <div className="absolute right-16">
+          <RainbowButton onClick={handleDownload}>Download CV</RainbowButton>
         </div>
       </div>
     </header>
