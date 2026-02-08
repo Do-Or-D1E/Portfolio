@@ -206,7 +206,7 @@ export default function Home() {
             <div className="px-[19px] py-[6px] rounded-[45px] shadow-[0px_4px_4px_0px_rgba(255,255,255,0.1)] outline outline-1 outline-white/30 inline-flex justify-center items-center gap-3 overflow-hidden select-none">
               <div className="size-2.5 bg-[#0071e3] rounded-full"></div>
               <div className="text-white text-[16px] sm:text-[22px] font-medium">
-                Tech Stack I've Worked With
+                Tech Stack I&apos;ve Worked With
               </div>
             </div>
           </div>
